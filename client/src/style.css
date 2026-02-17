@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* ES: Tailwind base (reset + estilos base).
+  EN: Tailwind base (reset + base styles). */
+ /* ES: En Tailwind v4 usamos `@import "tailwindcss"` (y opcionalmente `@config`).
+  EN: In Tailwind v4 we use `@import "tailwindcss"` (and optionally `@config`). */
+
+/* ES: Estilos globales mínimos para la app.
+  EN: Minimal global styles for the app. */
+html,
+body {
+  height: 100%;
+}
+
+/* ES: Fondo por defecto (claro/oscuro) se maneja en la UI con Tailwind.
+  EN: Default background (light/dark) is handled in UI using Tailwind. */
+body {
+  margin: 0;
+}
